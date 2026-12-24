@@ -15,8 +15,9 @@ export const site = {
   /** Public URL of the site (no trailing slash) and the path it is served under. */
   url: "https://vicuna-eg.com",
   base: "/",
-  /** Writes a CNAME file into the build so GitHub Pages serves the custom domain. */
-  customDomain: "vicuna-eg.com",
+  /** Writes a CNAME file into the build so GitHub Pages claims a custom domain. Empty = none. Keep it empty:
+   *  vicuna-eg.com belongs to the new store (repo my-platform, Cloudflare Workers). */
+  customDomain: "",
 
   /** Domain email (Cloudflare Email Routing → Gmail). */
   email: "info@vicuna-eg.com",
